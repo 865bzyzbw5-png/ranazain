@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Muhammad Zain — Software Engineer based in Pakistan. Turning complex problems into simple interfaces." />
+    <title>Muhammad Zain | Software Engineer</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- BLOOD DRIP LAYER -->
+    <div class="blood-container" aria-hidden="true">
+      <span class="drip"></span><span class="drip"></span
+      ><span class="drip"></span><span class="drip"></span
+      ><span class="drip"></span>
+    </div>
+
+    <!-- NAV -->
+    <nav class="nav">
+      <a class="nav-brand" href="#home">ZAIN</a>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+      <div class="hero-inner">
+        <div class="hero-content">
+          <p class="eyebrow">Software Engineer &bull; Pakistan</p>
+          <h1>Muhammad Zain</h1>
+          <p class="tagline">Turning complex problems into simple interfaces.</p>
+          <div class="hero-actions">
+            <a class="btn-primary" href="#projects">View My Work</a>
+            <a class="btn-secondary" href="#contact">Get In Touch</a>
+          </div>
+        </div>
+
+        <div class="hero-portrait">
+          <div class="portrait-frame">
+            <img
+              src="images/me.jpg"
+              alt="Nighttime motorcycle street scene"
+              class="portrait-img"
+            />
+          </div>
+        </div>
+      </div>
+      <a class="scroll-hint" href="#about" aria-label="Scroll to about section">
+        <span>Scroll</span>
+        <span class="scroll-line"></span>
+      </a>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section class="about" id="about">
+      <div class="about-layout">
+        <div class="about-photo-wrap">
+          <div class="about-photo-frame">
+            <img
+              src="images/me.jpg"
+              alt="Nighttime motorcycle street scene"
+              class="about-photo"
+            />
+          </div>
+        </div>
+
+        <div class="about-content">
+          <p class="section-kicker">About Me</p>
+          <h2>Building with purpose.</h2>
+          <p>
+            I'm <strong>Muhammad Zain</strong>, a Software Engineer based in Pakistan.
+            I enjoy turning complex problems into simple, elegant interfaces that feel
+            intuitive to use.
+          </p>
+          <p>
+            From idea to implementation, I like building things that work well and look
+            good doing it. Whether it's a polished front end, a solid backend, or a
+            complete product from scratch, I focus on clean solutions, thoughtful details,
+            and reliable results.
+          </p>
+          <p>
+            I'm always learning, experimenting, and looking for meaningful problems to solve.
+            If you have an idea or a project in mind, let's build something great together.
+          </p>
+
+          <div class="about-details">
+            <div class="detail">
+              <span class="detail-label">Name</span>
+              <span class="detail-value">Muhammad Zain</span>
+            </div>
+            <div class="detail">
+              <span class="detail-label">Role</span>
+              <span class="detail-value">Software Engineer</span>
+            </div>
+            <div class="detail">
+              <span class="detail-label">Location</span>
+              <span class="detail-value">Pakistan</span>
+            </div>
+            <div class="detail">
+              <span class="detail-label">Email</span>
+              <span class="detail-value"><a href="mailto:mzainrana@outlook.com">mzainrana@outlook.com</a></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS SECTION -->
+    <section class="skills" id="skills">
+      <div class="skills-inner">
+        <p class="section-kicker center">What I Do</p>
+        <h2 class="section-title">Skills &amp; Focus</h2>
+        <div class="skills-grid">
+          <div class="skill-card">
+            <div class="skill-icon">&#9670;</div>
+            <h3>Frontend Development</h3>
+            <p>Clean, responsive interfaces built with modern web technologies and attention to detail.</p>
+          </div>
+          <div class="skill-card">
+            <div class="skill-icon">&#9670;</div>
+            <h3>Software Engineering</h3>
+            <p>Well-structured, maintainable solutions that turn real-world problems into working products.</p>
+          </div>
+          <div class="skill-card">
+            <div class="skill-icon">&#9670;</div>
+            <h3>Problem Solving</h3>
+            <p>Breaking down complex challenges into simple, practical, and user-friendly experiences.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section class="projects" id="projects">
+      <p class="section-kicker center">Selected Work</p>
+      <h2 class="section-title">Chronicles</h2>
+      <p class="section-subtitle">Selected builds, from full-stack applications to clean, responsive interfaces.</p>
+
+      <div class="projects-grid">
+        <article class="project-card">
+          <div class="project-number">01 / E-Commerce</div>
+          <h3>NovaCart</h3>
+          <p>A full-featured online store with smart product filtering, a persistent cart, coupon codes, and a smooth checkout flow.</p>
+          <div class="project-tags">
+            <span>React</span>
+            <span>Node.js</span>
+            <span>Payments</span>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-number">02 / Productivity</div>
+          <h3>Chrono</h3>
+          <p>A minimalist task and habit tracker with daily streaks, gentle reminders, and progress analytics built to keep you focused.</p>
+          <div class="project-tags">
+            <span>JavaScript</span>
+            <span>PWA</span>
+            <span>UI/UX</span>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-number">03 / Analytics</div>
+          <h3>Pulse Dashboard</h3>
+          <p>A real-time analytics dashboard that turns raw metrics into clean charts and actionable insights at a glance.</p>
+          <div class="project-tags">
+            <span>Dashboard</span>
+            <span>Charts</span>
+            <span>REST API</span>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-number">04 / Weather</div>
+          <h3>Skycast</h3>
+          <p>A location-aware weather app with hourly and 7-day forecasts, saved cities, and severe-weather alerts.</p>
+          <div class="project-tags">
+            <span>API</span>
+            <span>Responsive</span>
+            <span>Geolocation</span>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-number">05 / Finance</div>
+          <h3>Vault</h3>
+          <p>A personal finance manager to track income, expenses, and budgets with smart categorization and monthly reports.</p>
+          <div class="project-tags">
+            <span>Full-Stack</span>
+            <span>Database</span>
+            <span>Auth</span>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-number">06 / Realtime</div>
+          <h3>Chatter</h3>
+          <p>A lightweight real-time messaging app with chat rooms, typing indicators, and instant image sharing.</p>
+          <div class="project-tags">
+            <span>WebSockets</span>
+            <span>Node.js</span>
+            <span>Realtime</span>
+          </div>
+        </article>
+      </div>
+      <p class="projects-note">Like what you see? <a href="#contact">Let's build something together.</a></p>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="contact" id="contact">
+      <p class="section-kicker center">Get In Touch</p>
+      <h2 class="section-title">Summon Me</h2>
+      <p class="section-subtitle">Have a project, idea, or opportunity? I'd love to hear from you.</p>
+
+      <div class="contact-layout">
+        <div class="contact-info">
+          <div class="contact-item">
+            <span class="contact-label">Email</span>
+            <a class="contact-value" href="mailto:mzainrana@outlook.com">mzainrana@outlook.com</a>
+          </div>
+          <div class="contact-item">
+            <span class="contact-label">Instagram</span>
+            <a class="contact-value" href="https://instagram.com/zayn10__x" target="_blank" rel="noopener noreferrer">@zayn10__x</a>
+          </div>
+          <div class="contact-item">
+            <span class="contact-label">Location</span>
+            <span class="contact-value">Pakistan</span>
+          </div>
+          <p class="contact-note">
+            The quickest way to reach me is by email. Click below to start a conversation.
+          </p>
+          <a class="btn-primary contact-mail-btn" href="mailto:mzainrana@outlook.com?subject=Hello%20Zain">Send an Email</a>
+        </div>
+
+        <form class="contact-form" id="contactForm">
+          <label class="field">
+            <span>Your Name</span>
+            <input type="text" name="name" placeholder="Your name" required />
+          </label>
+          <label class="field">
+            <span>Your Email</span>
+            <input type="email" name="email" placeholder="you@example.com" required />
+          </label>
+          <label class="field">
+            <span>Your Message</span>
+            <textarea name="message" placeholder="Tell me about your project..." required></textarea>
+          </label>
+          <button type="submit">Send Summoning</button>
+          <p class="form-hint">This will open your email app with your message ready to send.</p>
+        </form>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="footer-inner">
+        <p class="footer-brand">Muhammad Zain</p>
+        <div class="footer-links">
+          <a href="mailto:mzainrana@outlook.com">Email</a>
+          <a href="https://instagram.com/zayn10__x" target="_blank" rel="noopener noreferrer">Instagram</a>
+        </div>
+        <p class="footer-copy">&copy; 2026 Muhammad Zain. Forged in darkness.</p>
+      </div>
+    </footer>
+
+    <script>
+      // Make the contact form open the user's email client with the message pre-filled.
+      (function () {
+        var form = document.getElementById('contactForm');
+        if (!form) return;
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+          var name = form.elements['name'].value.trim();
+          var email = form.elements['email'].value.trim();
+          var message = form.elements['message'].value.trim();
+          var subject = 'Portfolio inquiry from ' + name;
+          var body = 'Name: ' + name + '\nEmail: ' + email + '\n\n' + message;
+          var mailto = 'mailto:mzainrana@outlook.com'
+            + '?subject=' + encodeURIComponent(subject)
+            + '&body=' + encodeURIComponent(body);
+          window.location.href = mailto;
+        });
+      })();
+    </script>
+  </body>
+</html>
